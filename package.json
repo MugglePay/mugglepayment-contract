@@ -4,5 +4,12 @@
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
     "@openzeppelin/contracts": "^5.0.2",
     "hardhat": "^2.22.9"
+  },
+  "overrides": {
+    "elliptic": "6.6.1",
+    "ws@7": "7.5.14",
+    "lodash": "^4.18.0",
+    "picomatch@2": "^2.3.2",
+    "ws@8": "^8.23.0"
   }
 }
